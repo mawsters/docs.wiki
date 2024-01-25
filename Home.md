@@ -6,6 +6,7 @@ Group Name: **Mawsters**
 
 > - [Documentation](https://github.com/mawsters/docs/blob/main/README.md)
 > - [Kanban](https://github.com/orgs/mawsters/projects/3)
+> - [Minutes](https://github.com/mawsters/docs/wiki/Meeting-Minutes)
 
 <br/>
 
