@@ -1,8 +1,8 @@
 ### SC3040 Advanced Software Engineering Project Documentation
 
 ### ✏️ About
-Lab Group: **TEL1**
-Group Name: **Mawsters**
+Lab Group: **TEL1**<br/>
+Group Name: **Mawsters**<br/>
 
 > - [Documentation](https://github.com/mawsters/docs/blob/main/README.md)
 > - [Kanban](https://github.com/orgs/mawsters/projects/3)
